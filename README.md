@@ -4,7 +4,7 @@
 
 ### Hi, I'm Cristian 👋
 
-I work with **Flutter and Dart**, **C# / .NET** and **Node.js**, with a focus on **healthcare interoperability** and **release automation**. Through [Alpha Code Labs](https://alphacodelabs.de) I publish open-source packages, free apps and articles for anyone to use, learn from and improve.
+I work with **Flutter and Dart**, **C# / .NET** and **Node.js**, with a focus on **healthcare interoperability** and **release automation**. Through [Alpha Code Labs DE](https://alphacodelabs.de) I publish open-source packages, free apps and articles for anyone to use, learn from and improve.
 
 ## 📦 Flutter packages
 
