@@ -1,4 +1,4 @@
-<a href="https://alphacodelabs.de"><img src="assets/banner.svg" width="100%" alt="Cristian Picón, Flutter developer and creator of Alpha Code Labs"></a>
+<a href="https://alphacodelabs.de"><img src="assets/banner.svg" width="100%" alt="Alpha Code Labs DE: open software, shared with everyone"></a>
 
 <p align="center"><a href="https://alphacodelabs.de"><b>Website</b></a> &nbsp;·&nbsp; <a href="https://pub.dev/publishers/alphacodelabs.de/packages"><b>pub.dev</b></a> &nbsp;·&nbsp; <a href="https://medium.com/@cristian.apr99"><b>Articles</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/crianpiro99/"><b>LinkedIn</b></a></p>
 
